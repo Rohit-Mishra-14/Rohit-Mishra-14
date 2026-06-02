@@ -86,19 +86,11 @@ An AI-powered agricultural assistant designed to help farmers with:
 
 ---
 
-## 📈 GitHub Stats
-
-![Rohit's GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-
----
-
 ## 🤝 Connect With Me
 
-📧 Email: your-email@example.com
+📧 Email: mishrarohitt118@gmail.com
 
-💼 LinkedIn: www.linkedin.com/in/rohitmishra
+💼 LinkedIn: https://www.linkedin.com/in/rohit-mishra-3972853a8?utm_source=share_via&utm_content=profile&utm_medium=member_android
 
 🌐 Portfolio: Coming Soon
 
